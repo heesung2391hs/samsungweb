@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>삼성전자 소개</title>
+    <link href="style.css" type="text/css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        @font-face {
+            font-family: "BithumbGothicOriginal";
+            src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2610082345@original/original/Bithumb Gothic Original.woff2") format("woff2");
+            font-weight: 700;
+            font-display: swap;
+            font-style: italic;
+        }
+        
+        @font-face {
+            font-family: "BookkMyungjo";
+            src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/BookkMyungjo-Bd.woff2") format("woff2");
+            font-weight: 700;
+            font-display: swap;
+        }
+        
+        h1 {
+            font-family: "BithumbGothicOriginal";
+        }
+        
+        h2 {
+            font-size: 26px;
+        }
+        
+        p {
+            font-family: BookkMyungjo;
+        }
+        
+        h2,
+        ul {
+            font-family: BithumbGothicOriginal;
+            color: darkblue;
+        }
+        
+        #sub {
+            font-size: 3em;
+            text-align: center;
+        }
+        
+        .sam:hover {
+            font-size: 1.5em;
+            color: blue;
+        }
+        
+        .sung:hover {
+            font-size: 1.5em;
+            color: red;
+        }
+    </style>
+</head>
+
+<body id="mybody" style="background-color: LightCyan;" onload="drawImage()">
+    <script src="script.js"></script>
+    <div>
+        <header><i class="fa fa-html5" style="font-size:48px;color:red"></i>
+            <h1 id="sub"><span class="sam">삼성</span><span class="sung">전자</span></h1>
+            <input type="button" value="스타일변경" onclick="change()">
+            <input type="button" value="되돌리기" onclick="change2()">
+            <audio src="media/over-the-horizon-2013.mp3" controls loop>
+            </audio>
+            <hr>
+
+            <p>
+                대한민국의 전자기기·반도체 제조 기업이다. 삼성 계열사 중 최대 규모이자 대한민국 최대의 단일 기업으로, 글로벌 시장에서 한국을 대표하는 기업 브랜드로 손꼽힌다.
+            </p>
+            <figure>
+                <div class="logo"></div>
+                <figcaption>삼성전자 로고</figcaption>
+            </figure>
+        </header>
+        <nav>
+            <h2 id="h">목차</h2>
+            <ul>
+                <li><a href="#history">역사</a></li>
+                <li><a href="#Chairman">회장 & 로고</a></li>
+                <li><a href="#Business">사업</a></li>
+            </ul>
+        </nav>
+        <section>
+            <article id="history">
+                <h2 id="h1">역사</h2>
+                <p>1938년 삼성물산에서 출발한 삼성은 1969년 삼성전자를 창립하며 전자산업에 진출했고 1983년 세계 세 번째 64K DRAM 개발을 통해 메모리 반도체 성장의 기틀을 마련했다. 1997년 외환위기 당시 구조조정을 거쳐 국내 재계서열 1위의 대기업으로 자리를 굳히게 된다. 2009년 갤럭시 출시를 하였고 2010년 평면 TV·메모리 반도체 세계 점유율 1위 달성을 하였다. 현재는 메모리 호황으로 이득을 보고 있다.
+                </p>
+            </article>
+            <article id="Chairman">
+                <h2 id="h2">회장 & 로고</h2>
+                <form>
+                    <select id="image" onchange="drawImage()">
+                <option value="media/image2.png" >이병철</option>
+                <option value="media/image3.png">이건희</option>
+                <option value="media/image4.png" selected>이재용</option>
+                <option value="media/image1.png">로고</option>
+                <option value="media/image5.png">로고2</option>
+                </select>
+                    <img id="imageimage" src="media/image2.png" width="150" height="225" alt="이미지 없음">
+                </form>
+            </article>
+            <article id="Business">
+                <h2 id="h3">사업</h2>
+                <p>휴대폰과 노트북 등의 소비자 전자제품, 에어컨과 냉장고의 가전제품, 디스플레이와 통신 장비, 컴퓨터, 사무용 제품의 제조, 메모리 반도체, 그리고 제조인 파운드리 사업을 중심으로 한 종합 반도체와 디스플레이, 전자 부품 제조 사업을 하고 있다.</p>
+            </article>
+        </section>
+        <hr>
+        <footer>
+            <p>202678100 최희성, 2026년 12월 5일 작성, 위키백과, 책, 강의자료 참고</p>
+        </footer>
+    </div>
+</body>
+
+</html>
